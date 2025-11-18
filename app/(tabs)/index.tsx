@@ -8,7 +8,7 @@ import { GoogleGenerativeAI } from '@google/generative-ai';
 // In a real app, use environment variables (e.g., expo-constants or a .env file).
 // For this example, we'll keep the key location simple but add a strong warning.
 // ⚠️ WARNING: Never commit your API Key directly to a public repository!
-const GEMINI_API_KEY = "AIzaSyBCFfTnrBQ1uW2RZfQfWHQ3rQE7Uh0Bnmg"; 
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY; // Ensure you set this in your environment
 
 // Initialize Gemini
 const genAI = new GoogleGenerativeAI(GEMINI_API_KEY);
